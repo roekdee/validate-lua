@@ -1,0 +1,18 @@
+# Compiled Lua / LuaJIT bytecode
+*.luac
+luac.out
+
+# LuaRocks
+*.rock
+*.src.rock
+.luarocks/
+lua_modules/
+
+# busted / luacov output
+luacov.stats.out
+luacov.report.out
+
+# Editor / OS cruft
+.DS_Store
+*.swp
+*~
